@@ -1,0 +1,4 @@
+{"type": "workflow_start", "timestamp": "2026-01-22T19:02:42.151671+00:00", "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000", "data": {"workflow": "create_site", "name": "flux-api-test", "ssg": "hugo"}}
+{"type": "op_start", "timestamp": "2026-01-22T19:02:42.153336+00:00", "prev_hash": "7a11d1adb6e953e1414b9229206e1ee8da91062420f51fcef5cd19489e77bc60", "data": {"tool": "git.init", "path": "C:\\Users\\david\\flux02\\workspace\\flux02-prototypes\\01-mcp-native\\test-runs\\flux-api-test"}}
+{"type": "op_success", "timestamp": "2026-01-22T19:02:42.181618+00:00", "prev_hash": "3473a5d9a313a08a8a6972c7dbe0859825d35e47b11d58622a6d44cc20c103cd", "data": {"tool": "git.init", "branch": "main"}}
+{"type": "op_start", "timestamp": "2026-01-22T19:02:42.182637+00:00", "prev_hash": "842b87b8a9f5dd88cc0872382d7736ecbb52efd6c4daa7f4216efdf2a97e8532", "data": {"tool": "git.add", "files": ["."]}}
